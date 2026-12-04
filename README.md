@@ -3,8 +3,6 @@
 <!--
 **KlimovaIrina/KlimovaIrina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
 - 🔭 Имею опыт работы 8 лет в оценке рисков и внутреннем контроле. Развиваю экспертизу в риск‑ и фрод‑аналитике: выявляю скрытые риски, системные уязвимости и подозрительные паттерны, опираясь на аудиторский опыт и навык поиска отклонений в данных.
 - 🌱 Владею:
     • SQL (оконные функции, оптимизация запросов в PostgreSQL),
