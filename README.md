@@ -1,16 +1,17 @@
-## Hi there 👋
+## Здравствуйте, я риск‑аналитик. 👋
 
 <!--
 **KlimovaIrina/KlimovaIrina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 Имею опыт работы 8 лет в оценке рисков и внутреннем контроле. Развиваю экспертизу в риск‑ и фрод‑аналитике: выявляю скрытые риски, системные уязвимости и подозрительные паттерны, опираясь на аудиторский опыт и навык поиска отклонений в данных.
+- 🌱 Владею:
+    • SQL (оконные функции, оптимизация запросов в PostgreSQL),
+    • Python (Pandas, NumPy, SciPy) для анализа данных и статистики,
+    • работаю с большими массивами данных в PySpark и ClickHouse, строю и поддерживаю ETL‑пайплайны в Airflow,
+    • визуализирую результаты в Yandex DataLens, Python (Plotly и Matplotlib),
+    • применяю когортный анализ, выявляю аномальные паттерны и провожу кросс‑сверки между различными источниками данных.
+- 💬 Готова применять аналитические навыки и риск‑ориентированный подход для защиты бизнеса от мошенничества и искажений данных.
+- 📫 e-mail: klimova.io@yandex.ru
 -->
